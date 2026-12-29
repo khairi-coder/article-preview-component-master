@@ -28,8 +28,8 @@ The page presents an article preview with an image, article summary, and author 
 
 ## Links
 
-- Live site: 
-- Frontend Mentor solution: Add your solution URL here when available.
+- [Live site](https://khairi-coder.github.io/article-preview-component-master/)
+- [Frontend Mentor solution](https://github.com/khairi-coder/article-preview-component-master)
 
 ## Author
 
